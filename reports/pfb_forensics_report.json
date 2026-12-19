@@ -1,0 +1,69 @@
+{
+  "capture_file": "data/wideband_16msps_8ch_multi_emitter.cf32",
+  "capture_sha256": "efb04bf7c3ef6104ca5067917c6f801f7cfd7658161d7abb51b8f47f8fba7488",
+  "fs_wide_hz": 16000000.0,
+  "num_channels": 8,
+  "active_channels": [
+    1,
+    3,
+    6
+  ],
+  "total_signal_bursts": 3,
+  "active_channel_metrics": [
+    {
+      "channel": 1,
+      "center_offset_mhz": 2.0,
+      "signal_burst_count": 1,
+      "uncertain_interval_count": 2,
+      "signal_bursts": [
+        {
+          "state": "SIGNAL",
+          "start_sample": 1200,
+          "end_sample": 3613,
+          "num_samples": 2413,
+          "duration_us": 1206.5,
+          "snr_est_db": 29.0,
+          "obw_99_khz": 1708.98,
+          "papr_db": 4.16
+        }
+      ]
+    },
+    {
+      "channel": 3,
+      "center_offset_mhz": 6.0,
+      "signal_burst_count": 1,
+      "uncertain_interval_count": 52,
+      "signal_bursts": [
+        {
+          "state": "SIGNAL",
+          "start_sample": 2799,
+          "end_sample": 6214,
+          "num_samples": 3415,
+          "duration_us": 1707.5,
+          "snr_est_db": 32.39,
+          "obw_99_khz": 781.25,
+          "papr_db": 7.34
+        }
+      ]
+    },
+    {
+      "channel": 6,
+      "center_offset_mhz": -4.0,
+      "signal_burst_count": 1,
+      "uncertain_interval_count": 25,
+      "signal_bursts": [
+        {
+          "state": "SIGNAL",
+          "start_sample": 4400,
+          "end_sample": 7214,
+          "num_samples": 2814,
+          "duration_us": 1407.0,
+          "snr_est_db": 30.09,
+          "obw_99_khz": 943.85,
+          "papr_db": 0.62
+        }
+      ]
+    }
+  ],
+  "hardware_status": "NOT_EXECUTED (synthetic 16 MSPS complex64 multi-emitter benchmark)"
+}

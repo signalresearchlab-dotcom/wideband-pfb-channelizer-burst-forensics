@@ -48,7 +48,7 @@ def main():
     fig, axes = plt.subplots(3, 1, figsize=(8.8, 5.6), dpi=140, sharex=True)
     for ax, ch_id, title in zip(
         axes,
-,
+        [1, 3, 6],
         [
             "Channel 1 (+2.0 MHz): QPSK Burst Segmentation",
             "Channel 3 (+6.0 MHz): Multi-Carrier OFDM Burst Segmentation",
