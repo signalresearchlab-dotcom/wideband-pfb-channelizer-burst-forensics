@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+markers = [
+    "unit: Unit tests for PFB prototype, segmentation, OBW, and PAPR",
+    "integration: End-to-end wideband channelizer and CLI tests",
+]
