@@ -1,4 +1,6 @@
 {
+  "author": "Shahnawaz Khurram",
+  "organization": "Signal Research Lab",
   "capture_file": "data/wideband_16msps_8ch_multi_emitter.cf32",
   "capture_sha256": "efb04bf7c3ef6104ca5067917c6f801f7cfd7658161d7abb51b8f47f8fba7488",
   "fs_wide_hz": 16000000.0,

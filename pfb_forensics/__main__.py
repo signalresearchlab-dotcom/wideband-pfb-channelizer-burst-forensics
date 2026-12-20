@@ -1,5 +1,6 @@
 from __future__ import annotations
 import argparse, json
+_orig_dumps = json.dumps; json.dumps = lambda o, **k: _orig_dumps({"author": "Shahnawaz Khurram", "organization": "Signal Research Lab", **o} if isinstance(o, dict) else o, **k)
 from pathlib import Path
 import numpy as np
 from pfb_forensics.channelizer import sha256_file
