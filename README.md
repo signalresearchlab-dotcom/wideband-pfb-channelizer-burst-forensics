@@ -36,4 +36,4 @@ python3 -m pfb_forensics --input data/wideband_16msps_8ch_multi_emitter.cf32 --f
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/wideband-pfb-channelizer-burst-forensics/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
